@@ -106,6 +106,8 @@ Native and Electron/Tauri apps. Better for diff review, multi-pane layouts and a
 - [Dodaios](https://github.com/Dodaios/Dodaios) (formerly Personal Jarvis): Desktop app for Windows, macOS and Linux that runs installed coding CLIs such as Claude Code, Codex and OpenCode side by side in live terminal panes with call signs (T1, T2), steered by voice or chat, with diffs, an editor and Git next to the panes. ![GitHub Repo stars](https://img.shields.io/github/stars/Dodaios/Dodaios?style=social)
 - [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator): An orchestrator agent splits the work across parallel agents, each in its own git worktree, and sends failed CI checks and review comments back to the agent that owns the PR. iOS and Android apps for checking in on sessions remotely. ![GitHub Repo stars](https://img.shields.io/github/stars/OrchestratorInc/agent-orchestrator?style=social)
 
+- [Alook](https://github.com/alookai/alook): Group chat for people to coordinate locally running coding agents in shared rooms. ![GitHub Repo stars](https://img.shields.io/github/stars/alookai/alook?style=social)
+
 ## Orchestrators — Web & Self-hosted
 
 Browser-based, which means team-shareable and reachable from any device without installing anything.
@@ -297,6 +299,7 @@ Orchestrators only — the tools you would actually choose between. "Isolation" 
 | [intentic](https://github.com/intentic/intentic) | 🌐 Web + 🖥️ Desktop | 📦 container + 🌲 worktree | Many | Runs on your machine and survives a closed browser; diff review before a change lands |
 | [Dodaios](https://github.com/Dodaios/Dodaios) | 🖥️ Desktop | shared folder (optional worktree workspace) | Many | Live terminal panes with call signs, steered by voice or chat |
 | [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | 🖥️ Desktop + 📱 | 🌲 worktree | Many | CI failures and review comments go back to the owning agent |
+| [Alook](https://github.com/alookai/alook) | 🖥️ Desktop + 🌐 Web | — | Many | People and coding agents coordinate in shared rooms |
 
 ---
 
