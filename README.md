@@ -324,6 +324,7 @@ Not eligible for this list — it is an open-source list — but they define the
 - [Awesome Agent Orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators) — exhaustive index of parallel-agent orchestrators.
 - [Awesome CLI Coding Agents](https://github.com/bradAGI/awesome-cli-coding-agents) — terminal-native agents and their harnesses.
 - [Awesome Claude Code](https://github.com/hesreallyhim/awesome-claude-code) — commands, files and workflows for Claude Code.
+- [Awesome Multi-Agent IDEs](https://github.com/Ghosts/awesome-multi-agent-ides) — IDEs and workspaces for running several coding agents at once.
 
 ## Contributing
 
