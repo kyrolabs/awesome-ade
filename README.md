@@ -141,6 +141,7 @@ The harnesses that orchestrators drive. Pick the orchestrator for the workflow, 
 - [Qwen Code](https://github.com/QwenLM/qwen-code): Alibaba's CLI agent tuned for the Qwen-Coder models, with agentic repo understanding and workflow automation. ![GitHub Repo stars](https://img.shields.io/github/stars/QwenLM/qwen-code?style=social)
 - [SWE-agent](https://github.com/SWE-agent/SWE-agent): The research harness that popularised issue-to-patch automation, with a configurable agent-computer interface. ![GitHub Repo stars](https://img.shields.io/github/stars/SWE-agent/SWE-agent?style=social)
 - [mini-SWE-agent](https://github.com/SWE-agent/mini-swe-agent): The same idea in ~100 lines of Python — the reference implementation to read before writing your own harness. ![GitHub Repo stars](https://img.shields.io/github/stars/SWE-agent/mini-swe-agent?style=social)
+- [agentty](https://github.com/agentty-org/agentty): An agent harness for the terminal as one static C++ binary — ready to type in 47 ms and idling at 21 MB, driving the Claude, ChatGPT or Copilot plan you already pay for, or any local model. The loop is a pure reducer over an immutable domain state, which keeps provider codecs, tool dispatch and the TUI separately testable. ![GitHub Repo stars](https://img.shields.io/github/stars/agentty-org/agentty?style=social)
 
 ## Harnesses & Agent SDKs
 
