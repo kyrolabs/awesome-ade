@@ -71,6 +71,7 @@ Keyboard-driven mission control. You stay in the terminal; the tool handles sess
 - [agent-deck](https://github.com/asheshgoplani/agent-deck): One TUI over every session — groups, search, forking, git worktrees, cost tracking and a phone-controlled conductor for the whole fleet. ![GitHub Repo stars](https://img.shields.io/github/stars/asheshgoplani/agent-deck?style=social)
 - [ccswarm](https://github.com/nwiizo/ccswarm): Multi-agent orchestration with git worktree isolation and specialised roles for collaborative development. ![GitHub Repo stars](https://img.shields.io/github/stars/nwiizo/ccswarm?style=social)
 - [agent-manager](https://github.com/YoanWai/agent-manager): Runs your installed coding-agent CLIs unmodified, each in its own persistent tmux session, with live status, prompts sent without attaching, optional git worktrees, and a diff view whose line comments go back to the agent. ![GitHub Repo stars](https://img.shields.io/github/stars/YoanWai/agent-manager?style=social)
+- [Locals](https://github.com/Generated-Computers/Locals): One command, `locals run`, splits a task into parts and gives each to several agents on local models, each in its own sandboxed copy of the project; your tests pick the best version of each part before anything is written back. ![GitHub Repo stars](https://img.shields.io/github/stars/Generated-Computers/Locals?style=social)
 
 ## Orchestrators — tmux-native
 
@@ -297,6 +298,7 @@ Orchestrators only — the tools you would actually choose between. "Isolation" 
 | [intentic](https://github.com/intentic/intentic) | 🌐 Web + 🖥️ Desktop | 📦 container + 🌲 worktree | Many | Runs on your machine and survives a closed browser; diff review before a change lands |
 | [Dodaios](https://github.com/Dodaios/Dodaios) | 🖥️ Desktop | shared folder (optional worktree workspace) | Many | Live terminal panes with call signs, steered by voice or chat |
 | [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | 🖥️ Desktop + 📱 | 🌲 worktree | Many | CI failures and review comments go back to the owning agent |
+| [Locals](https://github.com/Generated-Computers/Locals) | ⌨️ CLI | project copy + macOS sandbox | Up to 6 by default | Local models on Apple Silicon, tests decide what is merged |
 
 ---
 
