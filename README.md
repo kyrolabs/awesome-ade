@@ -316,6 +316,7 @@ Not eligible for this list — it is an open-source list — but they define the
 - **[Kiro](https://kiro.dev/)** — AWS's spec-driven agentic IDE.
 - **[Google Antigravity](https://antigravity.google/)** — Agent-first IDE built around a browser-and-editor agent manager.
 - **[Jules](https://jules.google/)** — Google's asynchronous coding agent working from GitHub issues.
+- **[atrium](https://getatrium.dev/)** — Native macOS and Windows workspace for running Claude Code, Codex and 12 other coding agents, with director agents that hand jobs to staff, plus Linux hosts over SSH. Closed source with an MIT-licensed [adapter SDK](https://github.com/jonnyasmar/atrium-adapters); free during public beta.
 
 ## Related Lists
 
