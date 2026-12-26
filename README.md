@@ -194,6 +194,7 @@ The layer that makes parallelism safe. Worktrees isolate the filesystem; contain
 - [sandbox-runtime](https://github.com/anthropic-experimental/sandbox-runtime): Anthropic's OS-level sandboxing runtime for agents — filesystem and network restrictions applied to the agent's own process tree. ![GitHub Repo stars](https://img.shields.io/github/stars/anthropic-experimental/sandbox-runtime?style=social)
 - [container-use](https://github.com/dagger/container-use): Gives every agent its own containerised environment and git branch, so many agents work in parallel without conflicts and you can inspect any of them mid-run. ![GitHub Repo stars](https://img.shields.io/github/stars/dagger/container-use?style=social)
 - [Greywall](https://github.com/GreyhavenHQ/greywall): Deny-by-default command sandbox for coding agents — filesystem isolation, network control via a transparent proxy, built-in profiles for Claude Code and OpenCode, and a learning mode that generates configs. ![GitHub Repo stars](https://img.shields.io/github/stars/GreyhavenHQ/greywall?style=social)
+- [AgentBox](https://github.com/madarco/agentbox): Runs Claude Code, Codex or any agent in parallel, each in its own isolated box (a container or VM on your Mac, your own server, or a cloud sandbox such as Hetzner, Daytona, Vercel Sandbox or E2B) with its own git branch, while git credentials and pushes stay on the host. ![GitHub Repo stars](https://img.shields.io/github/stars/madarco/agentbox?style=social)
 
 ## Spec, Planning & Task Layers
 
