@@ -105,6 +105,7 @@ Native and Electron/Tauri apps. Better for diff review, multi-pane layouts and a
 - [WSP](https://github.com/wsp-labs/wsp): Agentic development environment for orchestrating different coding agents across machines and cloud workspaces. It syncs agent memory, skills, MCP servers, plugins, tools and configuration into each workspace, preserving the agent's context as its environment expands. Developers and agents can coordinate threads through the desktop app, CLI or MCP. ![GitHub Repo stars](https://img.shields.io/github/stars/wsp-labs/wsp?style=social)
 - [Dodaios](https://github.com/Dodaios/Dodaios) (formerly Personal Jarvis): Desktop app for Windows, macOS and Linux that runs installed coding CLIs such as Claude Code, Codex and OpenCode side by side in live terminal panes with call signs (T1, T2), steered by voice or chat, with diffs, an editor and Git next to the panes. ![GitHub Repo stars](https://img.shields.io/github/stars/Dodaios/Dodaios?style=social)
 - [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator): An orchestrator agent splits the work across parallel agents, each in its own git worktree, and sends failed CI checks and review comments back to the agent that owns the PR. iOS and Android apps for checking in on sessions remotely. ![GitHub Repo stars](https://img.shields.io/github/stars/OrchestratorInc/agent-orchestrator?style=social)
+- [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms): Native macOS app (Rust + Tauri) that puts installed Claude Code, Codex and Gemini CLI sessions in one group chat to plan, build and review each other's diffs, backed by a shared git-tracked Markdown memory (`AGENTS.md` convention), per-agent read cursors (80.9% fewer input tokens versus full-history rereading in a 100-turn replay) and per-run git checkpoints for undo. ![GitHub Repo stars](https://img.shields.io/github/stars/0xTaoZ/onebrain-rooms?style=social)
 
 ## Orchestrators — Web & Self-hosted
 
@@ -297,6 +298,7 @@ Orchestrators only — the tools you would actually choose between. "Isolation" 
 | [intentic](https://github.com/intentic/intentic) | 🌐 Web + 🖥️ Desktop | 📦 container + 🌲 worktree | Many | Runs on your machine and survives a closed browser; diff review before a change lands |
 | [Dodaios](https://github.com/Dodaios/Dodaios) | 🖥️ Desktop | shared folder (optional worktree workspace) | Many | Live terminal panes with call signs, steered by voice or chat |
 | [Orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | 🖥️ Desktop + 📱 | 🌲 worktree | Many | CI failures and review comments go back to the owning agent |
+| [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) | 🖥️ Desktop | shared folder + per-run git checkpoint | Many | Cross-vendor group chat; shared git Markdown memory and per-agent read cursors cut 100-turn input tokens by 80.9% |
 
 ---
 
