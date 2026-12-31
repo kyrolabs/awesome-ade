@@ -141,7 +141,7 @@ The harnesses that orchestrators drive. Pick the orchestrator for the workflow, 
 - [Qwen Code](https://github.com/QwenLM/qwen-code): Alibaba's CLI agent tuned for the Qwen-Coder models, with agentic repo understanding and workflow automation. ![GitHub Repo stars](https://img.shields.io/github/stars/QwenLM/qwen-code?style=social)
 - [SWE-agent](https://github.com/SWE-agent/SWE-agent): The research harness that popularised issue-to-patch automation, with a configurable agent-computer interface. ![GitHub Repo stars](https://img.shields.io/github/stars/SWE-agent/SWE-agent?style=social)
 - [mini-SWE-agent](https://github.com/SWE-agent/mini-swe-agent): The same idea in ~100 lines of Python — the reference implementation to read before writing your own harness. ![GitHub Repo stars](https://img.shields.io/github/stars/SWE-agent/mini-swe-agent?style=social)
-- [Nori CLI](https://github.com/tilework-tech/nori-cli): Open-source Rust terminal client built on Codex CLI and ACP that switches between Claude Code, Codex, Gemini CLI, and custom ACP agents from one TUI with session resume and MCP forwarding. ![GitHub Repo stars](https://img.shields.io/github/stars/tilework-tech/nori-cli?style=social)
+- [Nori CLI](https://github.com/tilework-tech/nori-cli): Rust terminal client that drives any ACP coding agent from one TUI, with session resume and MCP forwarding. ![GitHub Repo stars](https://img.shields.io/github/stars/tilework-tech/nori-cli?style=social)
 
 ## Harnesses & Agent SDKs
 
