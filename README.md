@@ -205,6 +205,7 @@ Autonomy without a spec produces confident nonsense. These tools give the agent 
 - [Task Master](https://github.com/eyaltoledano/claude-task-master): Turns a PRD into a dependency-aware task graph the agent works through one task at a time. ![GitHub Repo stars](https://img.shields.io/github/stars/eyaltoledano/claude-task-master?style=social)
 - [Backlog.md](https://github.com/MrLesk/Backlog.md): Git-native task manager — Markdown task files in the repo, with CLI, TUI and web board views that agents and humans share. ![GitHub Repo stars](https://img.shields.io/github/stars/MrLesk/Backlog.md?style=social)
 - [Agent OS](https://github.com/buildermethods/agent-os): Structured standards, specs and workflows so agents produce code that matches how your team actually builds. ![GitHub Repo stars](https://img.shields.io/github/stars/buildermethods/agent-os?style=social)
+- [i247](https://github.com/maddevsio/i247): Software-factory task and verification layer inside an ADE (T3 Code supported, Orca pilot) where developers set goals, resolve blockers, and maintain rules while the factory breaks goals into tasks, assigns coding agents, enforces independent PR review, and delivers checked changes via its GitHub issue/PR ledger. ![GitHub Repo stars](https://img.shields.io/github/stars/maddevsio/i247?style=social)
 
 ## Context, Skills & Routing
 
