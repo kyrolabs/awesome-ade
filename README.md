@@ -128,6 +128,7 @@ The ADE stops being a place you sit and becomes a thing you check on. These brid
 - [takopi](https://github.com/banteg/takopi): Telegram bridge that puts an agent session in a chat thread. ![GitHub Repo stars](https://img.shields.io/github/stars/banteg/takopi?style=social)
 - [ClaudeClaw](https://github.com/sbusso/claudeclaw): Persistent agent orchestrator as a Claude Code plugin — multi-channel routing (Slack, WhatsApp, Telegram), OS-level sandbox isolation, composable extensions, structured memory and webhook triggers. ![GitHub Repo stars](https://img.shields.io/github/stars/sbusso/claudeclaw?style=social)
 - [ADE](https://github.com/arul28/ADE): One workspace for Claude Code, Codex, Cursor, Factory Droid and OpenCode, with every chat and CLI session syncing in real time across macOS, Windows, iOS, web and terminal — start a thread on the desktop and finish it from another machine. ![GitHub Repo stars](https://img.shields.io/github/stars/arul28/ADE?style=social)
+- [Codex Go](https://github.com/chongyangzhang92-hub/codex-go): Runs Codex CLI directly on Android with a built-in terminal and optional virtual displays for interacting with Android apps. ![GitHub Repo stars](https://img.shields.io/github/stars/chongyangzhang92-hub/codex-go?style=social)
 
 ## Coding Agents (the engines)
 
